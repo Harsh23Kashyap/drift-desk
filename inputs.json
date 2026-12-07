@@ -1,0 +1,37 @@
+{
+  "p": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "true_confidence": [
+    "3/5",
+    "3/4",
+    "9/10"
+  ],
+  "wrong_confidence": [
+    "11/20",
+    "7/10",
+    "17/20"
+  ],
+  "budget": 8,
+  "gamma": [
+    "4/5",
+    "9/10",
+    "19/20"
+  ],
+  "minimum_calls": [
+    1,
+    3
+  ],
+  "labels": [
+    "T",
+    "W"
+  ],
+  "model_order": "p outer, true_confidence middle, wrong_confidence inner",
+  "stream_order": "lexicographic T/W strings, T first",
+  "cohort_laws": 27,
+  "cohort_streams": 6912,
+  "cohort_settings": 162,
+  "cohort_stream_settings": 41472
+}
