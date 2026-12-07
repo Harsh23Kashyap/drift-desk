@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "laws": 27,
+    "weighted_streams": 6912,
+    "settings": 162,
+    "stream_settings": 41472,
+    "sign_combinations": {
+      "delta_1_mu_-1": 5,
+      "delta_-1_mu_-1": 6,
+      "delta_1_mu_1": 13,
+      "delta_-1_mu_1": 3
+    },
+    "delay_three_vs_one": {
+      "ties": 44,
+      "improves": 17,
+      "worsens": 20
+    },
+    "positive_proxy_nonpositive_drift": 5
+  },
+  "corruptions_rejected": [
+    "missing_stream",
+    "wrong_mass",
+    "premature_stop"
+  ],
+  "study_sha256": "7f8ccafec8ee4b1b2673969dfff54348429277aace867de03595d8ce36e767c7",
+  "scope": "Independent implementation by same author, not external review"
+}
